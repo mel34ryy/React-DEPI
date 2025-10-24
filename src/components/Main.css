@@ -1,0 +1,22 @@
+.main-div {
+  background-color: #f0f2f5 !important;
+}
+
+.post .new input {
+  border: none !important;
+  border-radius: 24px;
+  background-color: #f0f2f5;
+  padding: 6px 12px;
+}
+
+.post .icons > div:first-of-type .icon {
+  color: #f24e1e;
+}
+
+.post .icons > div:nth-of-type(2) .icon {
+  color: #00a400;
+}
+
+.post .icons > div:last-of-type .icon {
+  color: #ffd233;
+}

@@ -1,0 +1,43 @@
+nav {
+  border-bottom: 2px solid #f0f2f5;
+}
+
+.navbar-brand .icon {
+  color: #1877f2;
+}
+
+.icon {
+  width: 28px !important;
+  height: 28px !important;
+  color: white;
+  stroke: black;
+  stroke-width: 20;
+  paint-order: stroke fill;
+}
+
+.active .icon {
+  color: #1877f2;
+}
+
+.img {
+  vertical-align: unset;
+}
+
+.search {
+  border-radius: 24px;
+  outline: none;
+  border: none;
+  background-color: #f0f2f5;
+}
+
+ul li .active {
+  border-bottom: 3px solid #1877f2;
+}
+
+.info .icon {
+  color: black;
+}
+
+.navbar-toggler {
+  box-shadow: none;
+}
